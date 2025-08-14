@@ -1,0 +1,20 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# Vite/构建
+dist/
+.vite/
+
+# IDE/系统
+.vscode/
+.DS_Store
+Thumbs.db
+
+# 环境变量
+*.env
+*.env.*
+!.env.example
+
+# 大型矢量数据（不想上传就保留；若要上传，删掉这一行）
+vector/
