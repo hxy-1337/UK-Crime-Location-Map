@@ -1,0 +1,25 @@
+/* 全局字体和基本布局 */
+:root {
+  font-family: system-ui, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+/* body 去掉 margin，铺满屏幕 */
+body {
+  margin: 0;
+}
+/* 页面背景 */
+body {
+  background: linear-gradient(180deg, #f7f9fc 0%, #eef3fb 100%);
+}
+
+/* Element Plus 主题主色（影响 el-button type=primary 等） */
+:root {
+  --el-color-primary: #2b7cff;
+}
+/* 让 #app 占满浏览器宽度 */
+#app {
+  width: 100%;
+  padding: 0;
+}

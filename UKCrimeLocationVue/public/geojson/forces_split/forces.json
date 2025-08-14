@@ -1,0 +1,346 @@
+[
+  {
+    "name": "Metropolitan Police",
+    "file": "metropolitan-police.json",
+    "center": [
+      51.481303,
+      -0.101536
+    ]
+  },
+  {
+    "name": "Cumbria",
+    "file": "cumbria.json",
+    "center": [
+      54.526558,
+      -3.051339
+    ]
+  },
+  {
+    "name": "Lancashire",
+    "file": "lancashire.json",
+    "center": [
+      53.856224,
+      -2.804207
+    ]
+  },
+  {
+    "name": "Merseyside",
+    "file": "merseyside.json",
+    "center": [
+      53.457408,
+      -2.980817
+    ]
+  },
+  {
+    "name": "Greater Manchester",
+    "file": "greater-manchester.json",
+    "center": [
+      53.510251,
+      -2.303519
+    ]
+  },
+  {
+    "name": "Cheshire",
+    "file": "cheshire.json",
+    "center": [
+      53.243346,
+      -2.683504
+    ]
+  },
+  {
+    "name": "Northumbria",
+    "file": "northumbria.json",
+    "center": [
+      55.241218,
+      -1.868251
+    ]
+  },
+  {
+    "name": "Durham",
+    "file": "durham.json",
+    "center": [
+      54.695032,
+      -1.716333
+    ]
+  },
+  {
+    "name": "North Yorkshire",
+    "file": "north-yorkshire.json",
+    "center": [
+      54.092524,
+      -1.350016
+    ]
+  },
+  {
+    "name": "West Yorkshire",
+    "file": "west-yorkshire.json",
+    "center": [
+      53.765007,
+      -1.641153
+    ]
+  },
+  {
+    "name": "South Yorkshire",
+    "file": "south-yorkshire.json",
+    "center": [
+      53.4839,
+      -1.321541
+    ]
+  },
+  {
+    "name": "Humberside",
+    "file": "humberside.json",
+    "center": [
+      53.737086,
+      -0.504516
+    ]
+  },
+  {
+    "name": "Cleveland",
+    "file": "cleveland.json",
+    "center": [
+      54.587398,
+      -1.220251
+    ]
+  },
+  {
+    "name": "West Midlands",
+    "file": "west-midlands.json",
+    "center": [
+      52.476463,
+      -1.866709
+    ]
+  },
+  {
+    "name": "Staffordshire",
+    "file": "staffordshire.json",
+    "center": [
+      52.811302,
+      -2.01858
+    ]
+  },
+  {
+    "name": "West Mercia",
+    "file": "west-mercia.json",
+    "center": [
+      52.420715,
+      -2.569879
+    ]
+  },
+  {
+    "name": "Warwickshire",
+    "file": "warwickshire.json",
+    "center": [
+      52.319099,
+      -1.605293
+    ]
+  },
+  {
+    "name": "Derbyshire",
+    "file": "derbyshire.json",
+    "center": [
+      53.088588,
+      -1.616816
+    ]
+  },
+  {
+    "name": "Nottinghamshire",
+    "file": "nottinghamshire.json",
+    "center": [
+      53.133783,
+      -1.011256
+    ]
+  },
+  {
+    "name": "Lincolnshire",
+    "file": "lincolnshire.json",
+    "center": [
+      53.028846,
+      0.016823
+    ]
+  },
+  {
+    "name": "Leicestershire",
+    "file": "leicestershire.json",
+    "center": [
+      52.680119,
+      -0.988791
+    ]
+  },
+  {
+    "name": "Northamptonshire",
+    "file": "northamptonshire.json",
+    "center": [
+      52.32073,
+      -0.872784
+    ]
+  },
+  {
+    "name": "Cambridgeshire",
+    "file": "cambridgeshire.json",
+    "center": [
+      52.361609,
+      0.043155
+    ]
+  },
+  {
+    "name": "Norfolk",
+    "file": "norfolk.json",
+    "center": [
+      52.845072,
+      0.923255
+    ]
+  },
+  {
+    "name": "Suffolk",
+    "file": "suffolk.json",
+    "center": [
+      52.171732,
+      1.214782
+    ]
+  },
+  {
+    "name": "Bedfordshire",
+    "file": "bedfordshire.json",
+    "center": [
+      52.04513,
+      -0.450827
+    ]
+  },
+  {
+    "name": "Hertfordshire",
+    "file": "hertfordshire.json",
+    "center": [
+      51.827153,
+      -0.300509
+    ]
+  },
+  {
+    "name": "Essex",
+    "file": "essex.json",
+    "center": [
+      51.726587,
+      0.804593
+    ]
+  },
+  {
+    "name": "Thames Valley",
+    "file": "thames-valley.json",
+    "center": [
+      51.798388,
+      -1.062486
+    ]
+  },
+  {
+    "name": "Hampshire",
+    "file": "hampshire.json",
+    "center": [
+      50.881042,
+      -1.299217
+    ]
+  },
+  {
+    "name": "Surrey",
+    "file": "surrey.json",
+    "center": [
+      51.259283,
+      -0.396964
+    ]
+  },
+  {
+    "name": "Kent",
+    "file": "kent.json",
+    "center": [
+      51.342995,
+      0.750237
+    ]
+  },
+  {
+    "name": "Sussex",
+    "file": "sussex.json",
+    "center": [
+      50.885951,
+      -0.34934
+    ]
+  },
+  {
+    "name": "London, City of",
+    "file": "london-city-of.json",
+    "center": [
+      51.513731,
+      -0.093408
+    ]
+  },
+  {
+    "name": "Devon & Cornwall",
+    "file": "devon-cornwall.json",
+    "center": [
+      50.394307,
+      -4.660505
+    ]
+  },
+  {
+    "name": "Avon and Somerset",
+    "file": "avon-and-somerset.json",
+    "center": [
+      51.222933,
+      -2.833528
+    ]
+  },
+  {
+    "name": "Gloucestershire",
+    "file": "gloucestershire.json",
+    "center": [
+      51.827017,
+      -2.178875
+    ]
+  },
+  {
+    "name": "Wiltshire",
+    "file": "wiltshire.json",
+    "center": [
+      51.354695,
+      -1.91334
+    ]
+  },
+  {
+    "name": "Dorset",
+    "file": "dorset.json",
+    "center": [
+      50.749158,
+      -2.151975
+    ]
+  },
+  {
+    "name": "North Wales",
+    "file": "north-wales.json",
+    "center": [
+      53.08477,
+      -3.979111
+    ]
+  },
+  {
+    "name": "Gwent",
+    "file": "gwent.json",
+    "center": [
+      51.701758,
+      -2.954091
+    ]
+  },
+  {
+    "name": "South Wales",
+    "file": "south-wales.json",
+    "center": [
+      51.615295,
+      -3.875094
+    ]
+  },
+  {
+    "name": "Dyfed-Powys",
+    "file": "dyfed-powys.json",
+    "center": [
+      51.968451,
+      -4.379225
+    ]
+  }
+]
